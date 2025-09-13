@@ -38,6 +38,6 @@ dependencies {
 
 test {
     useJUnitPlatform {
-        systemProperty "env", "prod"
+        systemProperties(System.getProperties())
     }
 }
